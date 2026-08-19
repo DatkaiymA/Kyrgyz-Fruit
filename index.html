@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width, initial-scale=1.0" />
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+  </style>
+</head>
+<body>
+  <section id="Menu" class=" relative min-h-screen p-10 bg-[radial-gradient(circle_at_80%_20%,rgba(255,146,51,0.18)_0%,rgba(255,255,255,0)_50%)] flex flex-col overflow-hidden bg-white">
+    <header class="navbar flex justify-between mb-16 mt-1 z-10 p-0">
+      <div class="text-2xl font-bold text-[#585858]">
+        <span class="text-[#ff9233]">KYRGYZ</span> FRUIT
+      </div>
+      <nav class="flex gap-8">
+        <a href="#Menu" class="font-medium text-[#ff9233] hover:text-[#cf7629] transition">Главная</a>
+        <a href="#aboutUs" class="font-medium text-[#585858] hover:text-[#666666] transition">О компании</a>
+        <a href="#products" class="font-medium text-[#585858] hover:text-[#666666] transition">Продукция</a>
+        <a href="#join" class="font-medium text-[#585858] hover:text-[#666666] transition">Сотрудничество</a>
+        <a href="#contacts" class="font-medium text-[#585858] hover:text-[#666666] transition">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="flex flex-1 items-center justify-between">
+      <div class="max-w-xl">
+        <span class="badge badge-lg bg-[#fff0e0] border-none text-[#ff9233] font-semibold mb-6 px-4 py-3 rounded-full">
+          Кыргызстандагы №1 кургатылган жемиштер
+        </span>
+        
+        <h1 class="text-4xl font-bold text-[#585858] leading-snug mb-10">
+          <span class="text-[#ff9233]">Европа Биримдигине</span> кургатылган жемиш- <br />
+          терди, жаңгактарды, төө <br />
+          буурчакты жана балды <br />
+          экспорттоо
+        </h1>
+
+        <div class="flex gap-10">
+          <div class="flex flex-col">
+            <span class="text-2xl font-bold text-[#585858]">5.000+</span>
+            <span class="text-sm text-gray-400 mt-1">Клиент</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-2xl font-bold text-[#585858]">8.000+</span>
+            <span class="text-sm text-gray-400 mt-1">Доставка</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-2xl font-bold text-[#585858]">1.000+</span>
+            <span class="text-sm text-gray-400 mt-1">Рейтинги</span>
+          </div>
+        </div>
+
+        <a href="#ReadMore" class="btn relative bg-[#ff9233] hover:bg-[#e07d24] text-white border-none rounded-full px-10 h-10 w-40 normal-case ml-100 mt-5 font-600">
+          Толугураак
+          <img src="./assets/images/icons/117480-middle 1.svg" class="absolute -top-4 -right-4 w-9 h-auto" alt="пчела" />
+        </a>
+      </div>
+
+      <div class="relative flex items-center justify-center -m-20 -mt-50">
+        <div class="absolute top-5 -left-10 w-40 h-40 bg-[url('dots.svg')] bg-contain bg-no-repeat opacity-70 z-10"></div>
+        <img src="./assets/images/backgrounds/Group 8438.svg" alt="Фон" class="w-full h-auto" />
+        <img src="./assets/images/content/cup.png" alt="Накладка" class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-auto h-80 pr-10" />
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="driedFruits flex flex-row justify-center gap-4 mt-5">
+      <div class="raisin">
+        <img src="./assets/images/content/A7R00035-0-0-0-0-1593408739.png" alt="" class="w-70 h-90" />
+        <p class="pt-2 pl-2 font-[600]">Изюм - голден (жомбо-крупный)</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+      </div>
+
+      <div class="apricot">
+        <img src="./assets/images/content/A7R00022-0-0-0-0-1593408767.png" alt="" class="w-70 h-90" />
+        <p class="pt-2 pl-2 font-[600]">Абрикос</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+      </div>
+
+      <div class="blackRaisin">
+        <img src="./assets/images/content/A7R00015-0-0-0-0-1593408704.png" alt="" class="w-70 h-90" />
+        <p class="pt-2 pl-2 font-[600]">Изюм черный Жомбо</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+      </div>
+    </div>
+
+    <div id="ReadMore" class="aboutFruit ml-3 mt-6 flex flex-row items-start gap-4 mt-25">
+      <img src="./assets/images/content/8531z799a3394.png" alt="KYRGYZ FRUIT" class="w-120 h-auto flex-shrink-0" />
+      <div class="flex flex-col">
+        <h2 class="text-2xl font-bold mb-2 mt-10 -ml-5 text-[#585858]">
+          <span class="text-[#ff9233]">KYRGYZ</span> FRUIT
+        </h2>
+        <p class="text-gray-700 -ml-5 text-[#585858]">
+          <span class="text-[#ff9233]">Кургатылган жемиштер – </span> бул жаңы жемиштердеги же мөмөлөрдөгү <br />
+          нымдуулуктун көпчүлүгү кургатуу жолу менен алынып салынган <br />
+          кургатылган жемиштер же мөмөлөр. Кургатылган жемиштер табигый жол <br />
+          менен (мисалы, күндө) же өнөр жайлык ыкмалар менен (мисалы, <br />
+          кургаткыч же жашылча кургаткыч колдонуу менен) кургатылат.
+        </p>
+      </div>
+    </div>
+
+    <div class="nuts mt-25">
+      <div class="nutsName flex justify-center mb-10 font-[600] text-[#ff9233]">ЖАҢГАКТАР</div>
+
+      <div class="driedFruits flex flex-row justify-center gap-4 mt-5">
+        <div class="raisin">
+          <img src="./assets/images/content/3dec43401a220a1561cabd935be5e992.png" alt="" class="w-70 h-auto" />
+          <p class="pt-2 pl-2 font-[600]">Миндаль в скорлупе</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="apricot">
+          <img src="./assets/images/content/d8740020a1b3f95df94a0b08319c3f08.png" alt="" class="w-70 h-auto" />
+          <p class="pt-2 pl-2 font-[600]">Миндаль в скорлупе</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="blackRaisin">
+          <img src="./assets/images/content/4ba9134a4aa5f2ddfac231a2fd478a05.png" alt="" class="w-70 h-auto" />
+          <p class="pt-2 pl-2 font-[600]">Грецcкий орех экстра светлый</p>
+          <a href="#" class="inline-flex items-center justify-center gap-2 bg-[#ff9233] hover:bg-[#e07d24] text-white rounded-full px-6 py-2.5 mt-5 font-normal transition-colors text-base no-underline">
+            <span>Learn more</span>
+            <svg class="w-5 h-5 shrink-0" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="flex justify-center items-center min-h-screen bg-white px-4">
+    <div class="relative w-full max-w-4xl overflow-hidden rounded-3xl bg-[#EADDCA] h-110 md:p-12">
+      <div class="absolute mt-10 mr-10">
+        <img src="./assets/images/backgrounds/Group 8441.svg" alt="Волны" class="h-auto w-auto object-cover" />
+      </div>
+
+      <div class="absolute inset-0 z-0 bg-black/5"></div>
+
+      <div class="relative z-10 flex flex-col items-center justify-center gap-5 text-center">
+        <h2 class="text-[20px] font-[600] tracking-tight text-[#ff9233]">
+          ПРИСОЕДИНЯЙТЕСЬ К НАМ!
+        </h2>
+
+        <p class="text-4xl md:text-5xl font-[600] text-[#585858] -mt-5">
+          Подпишись на получение <br />новостей и выигрывай!
+        </p>
+
+        <p class="max-w-2xl text-sm md:text-base text-[#585858] leading-relaxed">
+          Несколько раз в месяц, но не более раза в неделю, мы высылаем <br /> информацию об актуальных акциях,
+          о <br />лучших предложениях, о распродажах и ценных конкурсах.
+        </p>
+
+        <div class="relative w-full max-w-lg mt-6">
+          <input
+            type="email"
+            placeholder="Адрес Вашей электронной почты"
+            class="w-full rounded-full border-0 bg-white px-6 py-3.5 pr-36 text-gray-800 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[#ff9233]/50 text-base"
+            required
+          />
+          <button
+            type="submit"
+            class="absolute right-1.5 top-1/2 h-10 -translate-y-1/2 rounded-full bg-[#ff9233] px-6 py-2 font-[300] text-white transition hover:bg-[#e6822e] text-sm whitespace-nowrap"
+          >
+            подписаться
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aboutUs">
+    <div class="AboutName flex justify-center font-bold text-[#ff9233] text-[21px]">О КОМПАНИИ</div>
+
+    <div class="AboutText flex flex-row mr-10 ml-25 gap-5 text-[13px] w-250 mt-5">
+      <p>
+        Наша компания основана в 2009 году. Мы являемся крупным <br />производителем и экспортером сухофруктов в Кыргызстане. На <br />сегодняшний день KYRGYZ FRUIT — один из лидеров на Кыргызском <br />рынке по производству и продаже биологически чистых, а значит <br />произведённых из натурально выращенного сырья, сухофруктов. Мы <br />экспортируем нашу продукцию во все страны Западной Европы. Самые <br />большие объёмы поставок осуществляются в такие страны как <br />Великобритания, Германия, Израиль.
+      </p>
+      <p>
+        Вся продукция производится на высококачественном оборудовании. Изюм <br />проходит лазерную обработку на оборудовании VISYS, а также сортируется <br />по цвету и размеру. Качество нашей продукции отвечает всем <br />международным стандартам, так как она производится в стерильных <br />условиях из экологически чистого сырья. Грамотная работа <br />квалифицированного персонала, отличное знание аграрного дела и <br />желаний потребителей позволяет нашей компании стремительно и <br />динамично развиваться на мировом рынке.
+      </p>
+    </div>
+
+    <div class="flex flex-row justify-center gap-10 h-auto w-auto mt-5">
+      <div>
+        <img src="./assets/images/icons/Group-3.svg" alt="" class="ml-10" />
+        <p class="text-center">
+          Оригинальное <br /> происхождение сырья <br />(Произведено в <br />Кыргызстане)
+        </p>
+      </div>
+
+      <div>
+        <img src="./assets/images/icons/Group-4.svg" alt="" class="ml-5" />
+        <p class="text-center">
+          Непередаваемый <br />вкус <br />Кыргызских <br />сухофруктов
+        </p>
+      </div>
+
+      <div>
+        <img src="./assets/images/icons/Group-5.svg" alt="" class="ml-10" />
+        <p class="text-center">
+          Комплексная <br />поддержка заказчика <br />(от технической до <br />визовой)
+        </p>
+      </div>
+
+      <div>
+        <img src="./assets/images/icons/Vector-4.svg" alt="" class="w-27 h-27 -mt-2" />
+        <p class="text-center">
+          Прямые поставки <br />(отсутствие <br />посредников)
+        </p>
+      </div>
+
+      <div>
+        <img src="./assets/images/icons/Vector-3.svg" alt="" class="w-30 h-30 -mt-4" />
+        <p class="text-center">Разумные <br />цены</p>
+      </div>
+    </div>
+  </section>
+  <section id="contacts">
+    <footer class="footer sm:footer-horizontal bg-white text-base-content p-10 mt-10">
+<div class="adress">
+    <div class="text-2xl font-bold text-[#585858] ml-8 mb-3">
+        <span class="text-[#ff9233]">KYRGYZ</span> FRUIT
+    </div>   
+    <div>
+        <div class="flex items-start ml-7">
+            <img src="./assets/images/icons/location_on.svg" alt="" class="">
+            <span>Адрес: Кыргызстан,</span>
+        </div>
+        <div class="ml-8">
+            <p>
+                720073 Бишкек, <br>
+                Сокулук район, ул. <br>
+                Ленина 1
+            </p>
+        </div>
+    </div>
+    <div class="ml-8 mt-10">
+        <p>©Copyright Kyrgyz Fruit</p>
+    </div>
+</div>
+<div>
+      <nav class=" flex flex-col gap-6 font-400 mt-2 -ml-30">
+    <h6 class="text-[#ff9233]">Feature</h6>
+<a href="#Menu">Menu</a>
+<a href="#join">Promo</a>
+<a href="#contacts">Contact</a>
+<a href="#aboutUs">About us</a>
+  </nav>
+</div>
+  <nav class=" mt-2 -ml-28">
+    <h6 class="mb-5 text-[#ff9233]">Get in Touch</h6>
+    <div class="flex flex-col">
+      <a class="flex items-start mb-10">
+        <img src="./assets/images/icons/location_on.svg" alt="">
+        <p>42.849659° 74.282131°</p>
+      </a>
+      <a class="flex items-start mb-5">
+        <img src="./assets/images/icons/email.svg" alt="">
+        <p>Kyrgyzfruit@company.com</p>
+      </a>
+      <a class="flex items-start">
+        <img src="./assets/images/icons/call.svg" alt="">
+        <p>+996 312 11 11 11</p>
+      </a>
+    </div>
+  </nav>
+<div>
+      <nav class=" gap-6 font-400 mt-2 -ml-30">
+    <h6 class="">Следите за нами</h6>
+    <div class="flex flex-row gap-4 mt-6">
+            <a class="link link-hover"><img src="./assets/images/icons/instagram (2) 1.svg" alt=""></a>
+    <a class="link link-hover"><img src="./assets/images/icons/linkedin (2) 1.svg" alt=""></a>
+    <a class="link link-hover"><img src="./assets/images/icons/Vector-2.svg" alt=""></a>
+
+    </div>
+  </nav>
+</div>
+</footer>
+  </section>
+</body>
+</html>
